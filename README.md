@@ -3,7 +3,6 @@
 A Python signal-processing project in two parts: first a short piano piece is synthesised from pure sine tones, then random noise is added to it and removed again by analysing the signal in the frequency domain.
 
 > Built for the Signals and Systems course at the German University in Cairo.
-> Team: [add teammate's name, or remove this line if it was solo work]
 
 ## Part 1: Synthesising a song (`Milestone1.py`)
 
