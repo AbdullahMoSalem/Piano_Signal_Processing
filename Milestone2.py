@@ -52,7 +52,7 @@ f = np. linspace(0 , 512 , int(N/2))
 
 '''We converted the song without noise from the time domain to the frequency domain'''
 x_f = fft(x)
-x_f = 2/N * np.abs(x_f [0:np.int(N/2)])
+x_f = 2/N * np.abs(x_f [0:int(N/2)])
 
 '''We generated two random integer frequencies to represent the noise added to the song'''
 fn1 , fn2 = np. random. randint(0, 512, 2)
@@ -61,7 +61,7 @@ n = np.sin(2*np.pi*fn1*t)+np.sin(2*np.pi*fn2*t)
 '''We added the noise to the song then converted it to the frequency domain'''
 xn = x+n
 xn_f = fft(xn)
-xn_f = 2/N * np.abs(xn_f [0:np.int(N/2)])
+xn_f = 2/N * np.abs(xn_f [0:int(N/2)])
 
 '''We created z which contains array of indecies of the two random frequencies
    and their types then we get the indecies of the two frequencies'''
@@ -81,7 +81,7 @@ sd.play(xFiltered, 3*1024)
 
 '''We converted the filtered song to frequency domain to plot it in both time & frequency domain'''
 xFiltered_f = fft(xFiltered)
-xFiltered_f = 2/N * np.abs(xFiltered_f [0:np.int(N/2)])
+xFiltered_f = 2/N * np.abs(xFiltered_f [0:int(N/2)])
 
 '''We figured the the graphs in the time domain alone'''
 plt.figure()
