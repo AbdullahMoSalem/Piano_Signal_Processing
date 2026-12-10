@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Course briefs
+*.pdf
+
+# macOS
+.DS_Store
+._*
+__MACOSX/

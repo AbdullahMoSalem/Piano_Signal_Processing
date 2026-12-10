@@ -1,0 +1,5 @@
+Description:
+Synthesises a piano song from sine tones in Python, then removes random noise from it using FFT-based frequency-domain analysis.
+
+Topics:
+python  signal-processing  fft  numpy  scipy  audio
